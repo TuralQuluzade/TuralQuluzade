@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning(Full-Stack Web Development at Holberton School)
+🌱 I’m currently learning(Software Developer at Holberton School)
 
 
 ## 🌐 Socials:
